@@ -1,19 +1,15 @@
 {
   "ticker": "NTSK",
-  "asOf": "2026-11-27",
-  "refreshedAt": "2026-11-28T03:29:44.958Z",
+  "asOf": "2026-11-30",
+  "refreshedAt": "2026-12-01T10:09:10.546Z",
   "market": {
-    "price": 28.5,
-    "prevClose": 26.44,
-    "dayChangePct": 7.79,
+    "price": 28.64,
+    "prevClose": 28.5,
+    "dayChangePct": 0.49,
     "yearLow": 11.17,
-    "yearHigh": 28.5
+    "yearHigh": 28.64
   },
   "priceHistory": [
-    {
-      "date": "Jul 9 '26",
-      "close": 12.42
-    },
     {
       "date": "Jul 10 '26",
       "close": 12.32
@@ -409,68 +405,72 @@
     {
       "date": "Nov 27 '26",
       "close": 28.5
+    },
+    {
+      "date": "Nov 30 '26",
+      "close": 28.64
     }
   ],
   "comps": [
     {
       "ticker": "ZS",
       "name": "Zscaler",
-      "price": 239.49,
-      "marketCapB": 38.46,
-      "evB": 36.1,
+      "price": 260.46,
+      "marketCapB": 41.83,
+      "evB": 39.47,
       "fwdRevB": 3.32,
       "growth": 24,
-      "evRev": 10.87
+      "evRev": 11.89
     },
     {
       "ticker": "PANW",
       "name": "Palo Alto Networks",
-      "price": 366.76,
-      "marketCapB": 255.26,
-      "evB": 251.1,
+      "price": 403.96,
+      "marketCapB": 281.16,
+      "evB": 277,
       "fwdRevB": 11.3,
       "growth": 14.5,
-      "evRev": 22.22
+      "evRev": 24.51
     },
     {
       "ticker": "CRWD",
       "name": "CrowdStrike",
-      "price": 217.2,
-      "marketCapB": 55.28,
-      "evB": 50.79,
+      "price": 235.24,
+      "marketCapB": 59.87,
+      "evB": 55.38,
       "fwdRevB": 5.9,
       "growth": 23,
-      "evRev": 8.61
+      "evRev": 9.39
     },
     {
       "ticker": "FTNT",
       "name": "Fortinet",
-      "price": 139.48,
-      "marketCapB": 101.82,
-      "evB": 99.82,
+      "price": 144.42,
+      "marketCapB": 105.43,
+      "evB": 103.43,
       "fwdRevB": 7.79,
       "growth": 15,
-      "evRev": 12.81
+      "evRev": 13.28
     },
     {
       "ticker": "S",
       "name": "SentinelOne",
-      "price": 25.29,
-      "marketCapB": 8.61,
-      "evB": 8,
+      "price": 25.89,
+      "marketCapB": 8.81,
+      "evB": 8.2,
       "fwdRevB": 1.2,
       "growth": 19,
-      "evRev": 6.66
+      "evRev": 6.83
     },
     {
       "ticker": "NET",
       "name": "Cloudflare",
-      "price": 296.79,
-      "marketCapB": 115.15,
-      "evB": 114.22,
+      "price": 331.75,
+      "marketCapB": 128.72,
+      "evB": 127.79,
       "fwdRevB": 2.81,
       "growth": 30,
-      "evRev": 40.65
+      "evRev": 45.48
     }
   ]
 }
