@@ -1,19 +1,15 @@
 {
   "ticker": "NTSK",
-  "asOf": "2026-12-24",
-  "refreshedAt": "2026-12-25T01:41:23.134Z",
+  "asOf": "2026-12-25",
+  "refreshedAt": "2026-12-26T01:34:49.777Z",
   "market": {
     "price": 40.01,
-    "prevClose": 39.02,
-    "dayChangePct": 2.54,
+    "prevClose": 40.01,
+    "dayChangePct": 0,
     "yearLow": 13.48,
     "yearHigh": 40.01
   },
   "priceHistory": [
-    {
-      "date": "Aug 5 '26",
-      "close": 14.08
-    },
     {
       "date": "Aug 6 '26",
       "close": 13.48
@@ -408,6 +404,10 @@
     },
     {
       "date": "Dec 24 '26",
+      "close": 40.01
+    },
+    {
+      "date": "Dec 25 '26",
       "close": 40.01
     }
   ],
